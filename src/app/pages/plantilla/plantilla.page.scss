@@ -1,0 +1,25 @@
+.col-centro {
+  display: flex;
+  justify-content: center;
+}
+
+
+.imagen-suplente{
+  width: 20%;
+  margin-right: 9px;
+}
+
+.seccion-suplentes{
+  background-color: #800404;
+}
+
+.seccion-titulares{
+  background-color: #439b4f;
+  background-image: url('https://files.passeidireto.com/a1da3b0c-0f3d-4f79-ae9e-660215cfd38e/bg1.png');
+
+  background-size: cover;      /* cubre todo el contenedor */
+  background-position: center; /* centra la imagen */
+
+}
+
+

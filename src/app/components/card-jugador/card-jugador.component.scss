@@ -1,0 +1,36 @@
+.card-stack {
+  position: relative;
+  overflow: visible;
+}
+
+.stat-primaria {
+  position: absolute;
+  background: #e17474;
+  padding: 10px; //controlo tamaño stat
+
+  transform: translate(-20px,-5px); //controlo la posicion horizontal/vertical
+
+  border: 2px solid rgb(12, 8, 2); // borde simple y suave
+  border-radius: 6px;
+
+  color: #ffffff;
+}
+.stat-secundaria {
+  position: absolute;
+  background: #527aa6;
+  padding: 10px; //controlo tamaño stat
+
+  transform: translate(-20px,40px); //controlo la posicion horizontal/vertical
+
+  border: 2px solid rgb(12, 8, 2); // borde simple y suave
+  border-radius: 6px;
+
+  color: #e1e4ec;
+}
+
+.card-main img{
+  border: 2px solid rgb(12, 8, 2); // borde simple y suave
+  border-radius: 6px;
+  width: 20vh;
+  max-height: 25vh;
+}
